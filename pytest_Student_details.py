@@ -1,4 +1,4 @@
-from student import student_details
+from Student_details import student_details
 
 def test_student_name():
     result = student_details("Enosh", "01FE25BCA030", "KLE Technological University", "Hubli")
